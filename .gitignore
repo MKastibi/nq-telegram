@@ -1,0 +1,6 @@
+.env
+.telegram-token
+.nq-data/
+__pycache__/
+*.py[cod]
+config.json

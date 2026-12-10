@@ -1,0 +1,10 @@
+{
+  "lucid_plan": "unknown",
+  "lucid_phase": "unknown",
+  "daily_high_impact": [],
+  "sessions": {
+    "london": ["08:00", "16:30"],
+    "new_york": ["09:30", "16:00"]
+  },
+  "consensus": {}
+}
